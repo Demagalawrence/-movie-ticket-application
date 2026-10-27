@@ -1,4 +1,4 @@
-# Movie Ticket Application (Django)
+# Movie Ticket Application 
 
 A Django-based movie ticket booking application. Uses SQLite for Django auth/admin and MongoDB (via MongoEngine) for application data. Integrates Stripe for payments and supports QR code generation for tickets.
 
